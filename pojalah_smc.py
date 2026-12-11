@@ -46,6 +46,7 @@ def check_pair(name, symbol):
 
 def main():
     state = load_state()
+    send("POJALAH SMC SCANNER STARTED-G")
     count = state.get("count", 0)
     for name, sym in PAIRS.items():
         sig = check_pair(name, sym)
